@@ -1,9 +1,81 @@
-selector { eigenschap: waarde; }
 body {
-  background-color: #f4f4f4;
+  margin: 0;
   font-family: Arial, sans-serif;
+  background-color: #f5f6eb;
+  color: #1d2419;
 }
 
-h1 {
-  color: navy;
+header {
+  background-color: #476838;
+  padding: 10px;
+  text-align: center;
 }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+.galerij {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 960px;
+  margin: 60px auto;
+  padding: 0 15px;
+}
+
+div {
+  border: 1px solid black;
+  background-color: #0b2001;
+  padding: 30px;
+}
+  .product-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+.product-info {
+  background-color: #c8e3aa;
+  border-radius: 6px;
+  padding: 8px;
+  margin-top: 6px;
+  text-align: center;
+}
+
+.product-info h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.product-info p {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+
+}footer {
+  background-color: #0b2001;
+  color: white;
+  padding: 0px;
+  display: flex;
+  justify-content: space-around;
+  
+}
+
+footer h2 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+}
+
+footer p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+
+
