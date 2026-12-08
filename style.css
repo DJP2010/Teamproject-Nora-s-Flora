@@ -14,7 +14,7 @@ header {
 nav a {
   color: white;
   text-decoration: none;
-  margin: 0 15px;
+  margin: 15px;
 }
 nav a:hover {
   text-decoration: underline;
@@ -55,7 +55,7 @@ div {
 }
 
 .product-info p {
-  margin: 4px 0 0 0;
+  margin: 4px;
   font-size: 14px;
 
 }footer {
@@ -68,12 +68,12 @@ div {
 }
 
 footer h2 {
-  margin: 0 0 6px 0;
+  margin:  6px;
   font-size: 18px;
 }
 
 footer p {
-  margin: 3px 0;
+  margin: 3px;
   font-size: 14px;
 }
 
