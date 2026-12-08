@@ -1,3 +1,111 @@
+.logo {
+    width: 110px;
+    height: 65px;
+    object-fit: contain;
+}
+
+
+.hero {
+    background-image: url("pexels-jmark-250716.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 396px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.offers {
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.offers h2 {
+    background-color: #405b3e;
+    color: white;
+    font-size: 24px;
+    font-weight: normal;
+    padding: 15px;
+    margin: 0 0 18px;
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 212px);
+    justify-content: center;
+    column-gap: 32px;
+    row-gap: 16px;
+}
+
+.offer-card {
+    background-color: #d9edb5;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.offer-card img {
+    width: 100%;
+    height: 142px;
+    object-fit: cover;
+    display: block;
+}
+
+.offer-card p {
+    font-size: 14px;
+    margin: 4px 2px;
+}
+
+
+.about {
+    background-color: #405b3e;
+    color: white;
+    min-height: 367px;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-text {
+    width: 475px;
+    text-align: center;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-image img {
+    width: 224px;
+    height: 285px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -58,7 +166,7 @@ div {
   margin: 4px 0 0 0;
   font-size: 14px;
 
-}footer {
+}footer {   
   background-color: #0b2001;
   color: white;
   padding: 0px;
@@ -76,6 +184,3 @@ footer p {
   margin: 3px 0;
   font-size: 14px;
 }
-
-
-
