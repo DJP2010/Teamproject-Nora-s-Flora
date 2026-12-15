@@ -14,7 +14,7 @@
     <nav class="site-nav" aria-label="Hoofdnavigatie">
       <a href="home.html">Home</a>
       <a href="Assortiment.html" aria-current="page">Assortiment</a>
-      <a href="contact1.html">Contact</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </header>
   <main class="assortiment-main">
@@ -104,5 +104,70 @@
       <p>Zaterdag : 10:00 - 17:00</p>
     </div>
   </footer>
+<!-- Chatbot knop en venster -->
+  <button id="chat-knop" onclick="wisselChat()">Chat</button>
+
+  <div id="chat-venster">
+    <div class="chat-kop">
+      <span>AI-assistent Nora's Flora</span>
+      <button onclick="wisselChat()">X</button>
+    </div>
+    <div id="chat-berichten">
+      <p class="bot-bericht">Hoi! Ik ben de AI-assistent van Nora's Flora. Vraag mij gerust naar openingstijden, adres, contact, prijzen of bezorging.</p>
+    </div>
+    <div class="chat-invoer">
+      <input id="chat-vraag" type="text" placeholder="Typ je vraag...">
+      <button onclick="stuurVraag()">Stuur</button>
+    </div>
+  </div>
+
+  <script>
+    function wisselChat() {
+      const venster = document.getElementById("chat-venster");
+      if (venster.style.display === "block") {
+        venster.style.display = "none";
+      } else {
+        venster.style.display = "block";
+      }
+    }
+
+    function stuurVraag() {
+      const invoer = document.getElementById("chat-vraag");
+      const berichten = document.getElementById("chat-berichten");
+      const vraag = invoer.value.trim();
+      if (vraag === "") return;
+
+      berichten.innerHTML += '<p class="gebruiker-bericht">' + vraag + '</p>';
+      berichten.innerHTML += '<p class="bot-bericht">' + maakAntwoord(vraag) + '</p>';
+      invoer.value = "";
+      berichten.scrollTop = berichten.scrollHeight;
+    }
+
+    function maakAntwoord(tekst) {
+      const v = tekst.toLowerCase();
+
+      if (v.includes("open") || v.includes("tijd")) {
+        return "We zijn open van maandag t/m vrijdag van 12:00 tot 17:00 en op zaterdag van 10:00 tot 17:00.";
+      }
+      if (v.includes("adres") || v.includes("waar") || v.includes("zwolle")) {
+        return "Ons adres is Pannenkoekendijk 420 B in Zwolle.";
+      }
+      if (v.includes("contact") || v.includes("mail") || v.includes("telefoon") || v.includes("bel")) {
+        return "Je kunt mailen naar contact@noraflora.com of bellen naar 06 12345678.";
+      }
+      if (v.includes("prijs") || v.includes("kost") || v.includes("assortiment") || v.includes("bloem") || v.includes("plant")) {
+        return "Onze prijzen beginnen al vanaf € 2,- voor een cactus en € 5,- voor zonnebloemen. Bekijk deze pagina voor alle prijzen!";
+      }
+      if (v.includes("trouw") || v.includes("boeket") || v.includes("bundel")) {
+        return "Onze speciaal samengestelde trouwdag bouquet bundel is verkrijgbaar vanaf € 25,-.";
+      }
+      if (v.includes("wie") || v.includes("ai") || v.includes("bot")) {
+        return "Ik ben een AI-assistent van Nora's Flora.";
+      }
+
+      return "Als AI-assistent weet ik dat helaas niet. Neem gerust contact op via contact@noraflora.com of bel 06 12345678.";
+    }
+  </script>
+
 </body>
 </html>
